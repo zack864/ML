@@ -1,0 +1,1 @@
+This is my Machine Learning repository where I try to make neural networks and other machine learning related projects.
